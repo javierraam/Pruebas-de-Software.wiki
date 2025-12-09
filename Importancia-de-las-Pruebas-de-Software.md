@@ -1,0 +1,7 @@
+La calidad en el desarrollo de productos tecnológicos se basa en un proceso de pruebas sólido. Este paso es crucial no solo para validar que todo funcione correctamente, sino también para asegurar que los usuarios tengan una experiencia final de alto rendimiento y seguridad, evitando costosas fallas después de la implementación.
+
+A lo largo de mi aprendizaje, he creado una metodología efectiva para detectar y corregir defectos y vulnerabilidades tanto en las etapas tempranas como en las avanzadas del desarrollo. He aprendido que identificar proactivamente los errores es una inversión que previene retrabajos y garantiza un producto de alta calidad.
+
+Mi experiencia incluye diversos tipos de pruebas funcionales, de regresión, de rendimiento y de seguridad, asegurando que cada parte del software cumpla con los estándares de calidad. Además, utilizo herramientas avanzadas para el seguimiento y la gestión de defectos, lo que facilita su resolución antes del lanzamiento final.
+
+Con este enfoque, ayudo a construir soluciones tecnológicas sólidas y confiables, donde se minimizan los riesgos y se prioriza la satisfacción del cliente. Mi compromiso es ser el guardián de la calidad, asegurando que cada lanzamiento ofrezca una experiencia fluida, segura y sin sorpresas.
